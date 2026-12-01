@@ -3,6 +3,22 @@
   <channel>
     <title>RavanSpeak</title>
     <item>
+      <title>Version 2.3.5</title>
+      <description><![CDATA[**RavanSpeak 2.3.5 — Smaller exports and easier editing**
+
+- **Smaller video with burned-in subtitles.** When you export a video, choose High, Medium, or Small. Medium is the default and makes a much smaller file. Subtitles stay full size and sharp, and your last choice is remembered.
+- **Pause while typing.** A new switch in the editor, off unless you turn it on. The video pauses while you type a subtitle and starts again when you leave the line, if it was playing.
+- **Persian digits in time fields.** You can type times with Persian (۰۱۲۳) or Arabic (٠١٢٣) digits. The field shows ordinary 0–9 digits once you finish.
+- **A line stays where it is while you edit its time.** Changing the time no longer makes the row jump away. It moves into the right place when you press Return or leave the field, and it stays selected.
+
+Apple Silicon · macOS 14+]]></description>
+      <pubDate>Tue, 01 Dec 2026 02:29:23 +0000</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>2.3.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/RubberDucky/ravanspeak/releases/download/v2.3.5/RavanSpeak.zip" type="application/octet-stream" sparkle:edSignature="+QOkwyhYAFzxdyEWPU5PSsftQSjl17ysFSeVc/SMa/26/KAwnAckBtsJobtayJdA78K//IpDY479Ex51tvG2Aw==" length="9504431" />
+    </item>
+    <item>
       <title>Version 2.3.4</title>
       <description><![CDATA[**RavanSpeak 2.3.4 — Manage subtitles**
 
