@@ -3,6 +3,25 @@
   <channel>
     <title>RavanSpeak</title>
     <item>
+      <title>Version 2.3.6</title>
+      <description><![CDATA[**RavanSpeak 2.3.6 — Steadier Gemini, and a Persian Whisper**
+
+- **Gemini no longer follows a moving alias.** Transcription, Hybrid polish, and Gemini translation use **Gemini 3.8 Flash** unless you choose **Gemini 3.5 Flash-Lite** in Settings. The old “newest Flash” switch and Gemini 2.5 Flash are gone (2.5 Flash was retired and was being sent to a different model). If your key can’t use the one you picked, the job says which model actually ran, and the finished line includes Google’s exact model version.
+- **Hybrid tells you when Gemini didn’t check a stretch.** If some parts stay as Whisper wrote them, the job ends with a warning like “3 of 8 parts couldn’t be checked by Gemini, check your key or internet.” That note is saved with the subtitles (version menu and Manage subtitles), along with how many parts were polished, the model, and the cost.
+- **Persian lines that come back as English junk are rejected.** If Gemini “corrects” a Persian line into something that’s mostly Latin letters (a known failure is بیا تو becoming “youtube”), that line keeps Whisper’s text.
+- **A Persian-tuned Whisper model.** In Generate, next to Large v3, you can pick **Persian Turbo — Farsi fine-tune**. It downloads once (~1.6 GB) and runs on your Mac. Large v3 is still the default, so you can compare them on the same episode. The model is givia’s Whisper large-v3-turbo Persian v4 (CC-BY-4.0).
+- **Fewer engines and languages.** ElevenLabs and OpenAI are gone. Translation is Gemini (the same 3.8 Flash / 3.5 Flash-Lite choice) or the on-device model. If you had been using OpenAI and a Gemini key is already saved, that key is used; otherwise translation falls back to the on-device model. The old keys are removed from this Mac. Languages are Persian, English, and Farsi transliteration (Finglish).
+- **Fix a section uses the same engine as Generate.** Hybrid drafts that stretch with the Whisper model you picked (including Persian Turbo), then Gemini corrects the words. A little audio on each side is heard so words on the boundary are not cut off, and the lines next to the section are left in place.
+- **A Gemini usage meter, and a clean stop when the free limit is hit.** Settings and Generate show today’s requests, tokens, an “if billed” estimate (the app can’t see whether billing is on), and when the daily limit resets — midnight Pacific, shown in your time zone, with a countdown. If Gemini says the free limit is used up, the job stops and says when it resets. You can choose “Resume automatically after reset”; finished parts are not done again. If the app is open at the reset, it notifies you and continues. If you quit, it offers to resume next time you open it.
+
+Apple Silicon · macOS 14+]]></description>
+      <pubDate>Thu, 03 Dec 2026 16:10:18 -0500</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>2.3.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/RubberDucky/ravanspeak/releases/download/v2.3.6/RavanSpeak.zip" type="application/octet-stream" sparkle:edSignature="jAHL3Hs/nOQOqC3fp7CzJ/ecIFtzeRcOmYJKcrlRWPeo45xA7e3cBSReIeVSOyWke0Bn9VFSRC6rmMGjZnx/Aw==" length="11394900" />
+    </item>
+    <item>
       <title>Version 2.3.5</title>
       <description><![CDATA[**RavanSpeak 2.3.5 — Smaller exports and easier editing**
 
